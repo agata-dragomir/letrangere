@@ -1,0 +1,156 @@
+html, body {
+text-align: left;
+font-family: "Times New Roman", Times, serif;
+}
+
+html { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: inherit; }
+
+body { line-height: 1.5; }
+img { border-style: none; margin-bottom: -5px; }
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+    margin: 5px 0;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Times New Roman", Times, serif;
+	font-size: 14px;
+	color: #000;
+    background:url(imgrsc/bg_main.png);
+	background-repeat: no-repeat;
+    background-position: center;
+	background-attachment: fixed;
+	background-size: cover;
+}
+
+#page
+{
+  margin: 0 auto 0 auto; 
+  display: block; 
+  height:auto;
+  position: relative; 
+  overflow: hidden; 
+  width: 800px;
+  background:#DFD1B4;
+  box-shadow: 10px 10px 5px #888888;
+    background:#ECE5DB;
+}
+
+#logo {
+background: #ECE5DB;
+height: 235px;
+width: 800px;
+margin: 0 auto;
+display: flex;
+align-items: center;
+position: relative;
+overflow: hidden;
+box-shadow: 10px 10px 5px #888888;
+font-family: "Times New Roman", Times, serif;
+font-size: 80px;
+color: #000;
+}
+
+#logo span {
+flex: 1;
+text-align: center;
+line-height: 1.1;
+}
+
+#logo small {
+display: block;
+font-size: 40px;
+}
+
+#navbar
+{
+margin:0 auto 0 auto;
+background-image:url(imgrsc/bar.png);
+background-repeat:no-repeat;
+height:55px;
+width:800px;
+line-height:55px;
+text-align:center;
+list-style:none;
+font-family: "Times New Roman", Times, serif;
+}
+
+#navbar li{
+    display:inline;
+	height:55px;
+}
+#navbar a{
+    display:inline-block;
+    font-size:14px;
+    font-weight:bold;
+    color:#000;
+    margin-left:27px;
+    margin-right:27px;
+}
+
+#navbar a:hover
+{
+    color:#B79966;
+}
+.Content
+{
+    width:800px;
+    padding: 10 30 50 30;
+    font-size:14px;
+    font-family: "Times New Roman", Times, serif;
+    line-height:30px;
+    display:table;
+    clear:both
+}
+
+a
+{
+    text-decoration:none;
+    color:#B79966;
+}
+
+a:hover
+{
+    color:#FF3300;
+}
+
+#footer {
+width: 800px;
+margin: 0 auto;
+height: 40px;
+text-align: center;
+font-size: 12px;
+color: #2A2A2A;
+padding-top: 25px;
+padding-bottom: 30px;
+}
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+div.gallery-item {
+    margin: 5px;
+    border: 1px solid #ccc;
+    width: 180px;
+}
+
+div.gallery-item:hover {
+    border: 1px solid #777;
+}
+
+div.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+div.gallery-item div.desc {
+    padding: 15px;
+    text-align: center;
+}
